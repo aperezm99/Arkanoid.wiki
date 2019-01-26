@@ -1,1 +1,1 @@
-Welcome to the Arkanoid wiki!
+# Welcome to the Arkanoid wiki!
