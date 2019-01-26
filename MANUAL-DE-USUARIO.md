@@ -16,4 +16,4 @@ y cada uno de estos tiene un efecto distinto , se explicaran a continuacion:<br/
    4.3-BarraGrande: te aumenta el tamaño de la barra para que sea mas dificil que se caiga<br/>
    4.4-BarraPequeña: cuidado este item trampa te desminuye el tamaño de la barra y te dificultara la partida<br/>
    4.5-Muro : portentosamente aparace bajo tu barra protegiendo a la bola de su procsima caida , es de un solo uso<br/>
-
+5.Este juego puede resultar adictivo , intente hacer descansos y no jugar mas de 2 horas seguidas
