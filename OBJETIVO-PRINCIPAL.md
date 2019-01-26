@@ -12,3 +12,10 @@ desplegara su efecto**
 
 Si terminas con todos ellos ganaras el juego y se te mostrara el tiempo que tardaste
 en acabar con todos e incluso se te dara la opcion de volver a iniciar la partida.
+En el caso de que la bola se te caiga al vacio mas de 2 veces perseras tus tres vidad y
+habras perdido
+
+![](https://github.com/aperezm99/Arkanoid/blob/master/perder.PNG)
+
+Una vez perdido solo queda volver a intentarlo , ya que la experiencia te acerca cada vez
+mas a la victoria y la practica hace al maestro.
