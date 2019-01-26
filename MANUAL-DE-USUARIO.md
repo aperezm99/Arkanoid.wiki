@@ -2,6 +2,7 @@
 
 El juego es intuitivo a la hora de empezar a jugar , pero
 puede resultar mas sencillo si se siguen algunas pautas o recomendaciones:
+![](http://movilesxiaomi.lamovileria.es/wp-content/uploads/2016/07/dmeu_y1833868_01_std.lang_.all_-300x300.png)
 <br/>1. La barra se maneja unicamente con el Mouse<br/>
 2.Cuando la bola esta pegada a la barra puedes eleguir entre tres tipos<br/>
 de trayectorias con sus botones (derecha , centro e inzquierda)<br/>
