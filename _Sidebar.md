@@ -2,6 +2,5 @@
 
 * [Pagina Inicial](https://github.com/aperezm99/Arkanoid/wiki/INICIO)
 * [Presentacion](https://github.com/aperezm99/Arkanoid/wiki/PRESENTACION)
-* [MANUAL DE INSTALACION](https://github.com/aperezm99/PracticaBuscaminas-BASE18-19/wiki/MANUAL-DE-INSTALACION)
-* [MEJORAS PROPUESTAS](https://github.com/aperezm99/PracticaBuscaminas-BASE18-19/wiki/MEJORAS-PROPUESTAS)
-* [PAGINA DEL AUTOR](https://github.com/aperezm99)
+* [Manual de usuario](https://github.com/aperezm99/Arkanoid/wiki/MANUAL-DE-USUARIO)
+* 
