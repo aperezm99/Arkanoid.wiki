@@ -1,3 +1,3 @@
-## Bienvenidos a la wiki del #ARKANOID 
+## Bienvenidos a la wiki del ARKANOID 
 
-### por Agustin Perez Martin
+### por : Agustin Perez Martin
