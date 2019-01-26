@@ -10,8 +10,9 @@ derecha de la ventana y se iran restando conforme pierdas la bola por la parte i
 si te quedas sin vidas tendras que volver a empezar<br/>
 4.Cada cubo que eliminemos tiene la posibilidad de lanzar un item, hay 5 clases de items en el juego<br/>
 y cada uno de estos tiene un efecto distinto , se explicaran a continuacion:<br/>
-   4.1-BolaGrande<br/>
-   4.2-<br/>
-   4.3-<br/>
-   4.4-<br/>
-   4.5-
+   4.1-BolaGrande: te aumenta el tamaño de la bola y arrasa con todos los bloques hasta que rompa 10 de ellos<br/>
+   4.2-Iman: te devuelve la bola a la barra para que puedas volver a dispararla , es muy util cuando estas a punto de terminar<br/>
+   4.3-BarraGrande: te aumenta el tamaño de la barra para que sea mas dificil que se caiga<br/>
+   4.4-BarraPequeña: cuidado este item trampa te desminuye el tamaño de la barra y te dificultara la partida<br/>
+   4.5-Muro : portentosamente aparace bajo tu barra protegiendo a la bola de su procsima caida , es de un solo uso<br/>
+
